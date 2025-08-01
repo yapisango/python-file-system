@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Jane Smith",
+        "age": 25,
+        "department": "Marketing"
+    },
+    {
+        "name": "Alice Johnson",
+        "age": 28,
+        "department": "HR"
+    },
+    {
+        "name": "John Doe",
+        "age": 30,
+        "department": "Sales"
+    }
+]
